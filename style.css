@@ -1,0 +1,26 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 120px;
+}
+.about {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+}
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 120px;
+}
+.stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
