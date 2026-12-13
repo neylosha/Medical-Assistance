@@ -127,13 +127,6 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 120px;
-}
-/* Stats section styles */
-.contact {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 120px;
   padding: 60px 100px;
 }
 .contact__left h2 {
@@ -158,4 +151,27 @@ img {
 .contact__right img {
   width: 575px;
   border-radius: 12px;
+}
+
+/* Footer section styles */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 100px;
+  background-color: #0b7a5c;
+  color: #ffffff;
+}
+.footer__left p {
+  margin-top: 8px;
+}
+.footer__right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.footer__right a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 15px;
 }
